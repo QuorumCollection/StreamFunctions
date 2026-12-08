@@ -19,7 +19,7 @@
 	},
 	"require-dev": {
 		"donatj/mddoc": "^0.14.1",
-		"phpstan/phpstan": "^2.2",
+		"phpstan/phpstan": "=2.4.0",
 		"phpunit/phpunit": "^9.6"
 	},
 	"autoload": {
